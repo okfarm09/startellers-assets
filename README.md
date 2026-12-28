@@ -10,7 +10,7 @@ Startellers 웹과 어드민에서 사용하는 브랜드 로고, 서비스 아�
 
 ## 출처와 적용 범위
 
-- 로고는 웹과 어드민의 `public/favicon.svg`에서 복사했습니다.
+- 로고는 웹과 어드민의 `public/favicon.svg`에서 복사했습니다. [로고 사용 이력](logos/USAGE_HISTORY.md)에서 소스와 운영 반영 기록을 확인할 수 있습니다.
 - 아이콘은 웹·어드민의 SVG 컴포넌트에서 내보냈습니다. 점성술 전통별 표장은 서비스 아이콘에 포함했습니다.
 - 타로는 `packages/tarot-renderer`로 렌더링했습니다. `data/tarot_sample.svg`는 참고용 샘플입니다. 정방향은 카드 ID로, 역방향은 같은 ID 뒤에 `-reversed.svg`를 붙여 찾을 수 있습니다.
 - Lucide 아이콘과 Google 브랜드 표지는 이 목록에서 제외했습니다.
