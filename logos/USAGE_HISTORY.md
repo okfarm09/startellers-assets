@@ -17,3 +17,10 @@
 | [어드민 로고](startellers-admin.svg) | `cf4b0435539c8c7d2ec3c757c023a50d0dbada91` |
 
 로고의 공개 조건은 [저장소 README](../README.md)에 명시되어 있습니다.
+
+## 운영 파비콘 URL
+
+- [Startellers 웹 파비콘](https://startellers.com/favicon.svg)
+- [Startellers 어드민 파비콘](https://admin.startellers.com/favicon.svg)
+
+운영 URL에는 현재 배포된 이미지가 표시됩니다. 과거 파일의 내용은 위 Git blob ID와 이 저장소의 커밋 이력으로 확인할 수 있습니다.
